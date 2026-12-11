@@ -26,8 +26,6 @@ This project showcases a Power BI report for exploring healthcare data through i
 - `README.md` — project overview and instructions
 - `Healthcare Analytics.pbix` — Power BI report file
 
-You can add dashboard screenshots later to make the project easier for visitors to preview on GitHub.
-
 ## Notes
 
 Specific KPIs, data sources, measures, and findings can be documented here after they have been verified from the report. Please do not publish identifiable patient information or confidential healthcare data in this public repository.
