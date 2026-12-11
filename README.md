@@ -4,11 +4,11 @@ An interactive healthcare analytics project built with Microsoft Power BI.
 
 ## Project overview
 
-This repository is intended to showcase a Power BI report for exploring healthcare data through interactive visualizations. The report can help users examine patterns in the available dataset and communicate findings more clearly.
+This project showcases a Power BI report for exploring healthcare data through interactive visualizations and supporting data-driven analysis.
 
 ## Project file
 
-- `Healthcare Analytics.pbix` — Power BI report file (upload this file to the repository).
+- **Healthcare Analytics.pbix** — Download the Power BI report and open it in Microsoft Power BI Desktop.
 
 ## Tools
 
@@ -17,22 +17,21 @@ This repository is intended to showcase a Power BI report for exploring healthca
 
 ## How to view the dashboard
 
-1. Download the `.pbix` file from this repository.
-2. Open it in Microsoft Power BI Desktop.
-3. If prompted, configure the data source using your authorized local dataset or credentials.
+1. Open the [Healthcare Analytics.pbix](./Healthcare%20Analytics.pbix) file in this repository.
+2. Download it using GitHub's download option if you want to open it locally.
+3. If Power BI prompts you to configure data sources or credentials, use the appropriate authorized data source.
 
 ## Repository contents
 
-- `README.md` — project description and usage instructions
-- `Healthcare Analytics.pbix` — Power BI report (to be added)
-- `screenshots/` — optional dashboard screenshots
+- `README.md` — project overview and instructions
+- `Healthcare Analytics.pbix` — Power BI report file
+- `screenshots/` — optional folder for dashboard screenshots (add screenshots here when available)
 
 ## Notes
 
-Please do not publish identifiable patient information or confidential healthcare data in this public repository. Add specific KPIs, data sources, and findings after confirming them from the report.
+Specific KPIs, data sources, measures, and findings can be documented here after they have been verified from the report. Please do not publish identifiable patient information or confidential healthcare data in this public repository.
 
 ## Author
 
-Divya Sai
-
+**Divya Sai**  
 Business Analytics portfolio project
