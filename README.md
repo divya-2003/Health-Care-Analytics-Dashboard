@@ -8,7 +8,7 @@ This project showcases a Power BI report for exploring healthcare data through i
 
 ## Project file
 
-- **Healthcare Analytics.pbix** — Download the Power BI report and open it in Microsoft Power BI Desktop.
+- **Healthcare Analytics.pbix** — the Power BI report included in this repository.
 
 ## Tools
 
@@ -17,15 +17,16 @@ This project showcases a Power BI report for exploring healthcare data through i
 
 ## How to view the dashboard
 
-1. Open the [Healthcare Analytics.pbix](./Healthcare%20Analytics.pbix) file in this repository.
-2. Download it using GitHub's download option if you want to open it locally.
+1. Download the [Healthcare Analytics.pbix](./Healthcare%20Analytics.pbix) file.
+2. Open it in Microsoft Power BI Desktop.
 3. If Power BI prompts you to configure data sources or credentials, use the appropriate authorized data source.
 
 ## Repository contents
 
 - `README.md` — project overview and instructions
 - `Healthcare Analytics.pbix` — Power BI report file
-- `screenshots/` — optional folder for dashboard screenshots (add screenshots here when available)
+
+You can add dashboard screenshots later to make the project easier for visitors to preview on GitHub.
 
 ## Notes
 
